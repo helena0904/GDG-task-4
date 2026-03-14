@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grade Calculator</title>
+    <link rel="stylesheet" href="gradecalculator.css">
+</head>
+<body>
+    <div class="container">
+        <div class="calculator-card">
+            <h1>Grade Calculator</h1>
+            <p class="subtitle">Enter your marks to find your grade</p>
+            
+            <div class="input-group">
+                <label for="marks">Enter Marks (0-100)</label>
+                <input type="number" id="marks" min="0" max="100" placeholder="Enter marks...">
+            </div>
+            
+            <button id="calculateBtn">Calculate Grade</button>
+            
+            <div id="result" class="result"></div>
+            
+            <div class="grade-scale">
+                <h3>Grade Scale</h3>
+                <div class="scale-grid">
+                    <div class="scale-item"><span class="grade">A+</span><span class="range">90-100</span></div>
+                    <div class="scale-item"><span class="grade">A</span><span class="range">85-89</span></div>
+                    <div class="scale-item"><span class="grade">A-</span><span class="range">80-84</span></div>
+                    <div class="scale-item"><span class="grade">B+</span><span class="range">75-79</span></div>
+                    <div class="scale-item"><span class="grade">B</span><span class="range">70-74</span></div>
+                    <div class="scale-item"><span class="grade">B-</span><span class="range">65-69</span></div>
+                    <div class="scale-item"><span class="grade">C+</span><span class="range">60-64</span></div>
+                    <div class="scale-item"><span class="grade">F</span><span class="range">Below 60</span></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="gradecalculator.js"></script>
+</body>
+</html>
